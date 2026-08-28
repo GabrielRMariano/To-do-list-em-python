@@ -1,7 +1,7 @@
 import sqlite3
 from datetime import datetime
 
-NOME_BANCO = r"C:\Users\User\Documents\todo_v2.db"
+NOME_BANCO = "todo.db"
 
 def conectar():
     con = sqlite3.connect(NOME_BANCO)
